@@ -2,20 +2,35 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Vengal Reddy Gaddam · Senior Platform Engineer: AI/ML Platforms, MLOps &amp; GenAI</title>
-  <meta name="description" content="Vengal Reddy Gaddam, a senior platform engineer with 8 years of taking AI, ML and cloud systems from business problem to production on AWS: AI/ML platforms, MLOps, GenAI agents, developer self-service and FinOps.">
-  <meta name="theme-color" content="#070b19">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vengal Reddy Gaddam · Senior Platform Engineer</title>
+  <meta name="description" content="Vengal Reddy Gaddam is a senior platform engineer with 8 years of taking AI, ML and cloud systems from business problem to production on AWS: AI/ML platforms, MLOps, GenAI agents, developer self-service and FinOps.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://vengal-work.github.io/">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Vengal Reddy Gaddam · Senior Platform Engineer">
-  <meta property="og:description" content="AI/ML platforms, MLOps and GenAI on AWS: 8 years across Cognizant, Infosys, Cargill, Commonwealth Bank and BMW TechWorks India.">
+  <meta property="og:description" content="AI/ML platforms, MLOps and GenAI on AWS. 8 years across Cognizant, Infosys, Cargill, Commonwealth Bank and BMW TechWorks India.">
   <meta property="og:url" content="https://vengal-work.github.io/">
   <meta property="og:image" content="https://vengal-work.github.io/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" as="image" href="assets/img/portrait-480.webp" type="image/webp">
   <link rel="stylesheet" href="assets/css/styles.css">
-  <script>document.documentElement.classList.add('js');</script>
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var t = localStorage.getItem('appearance');
+        if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t);
+      } catch (e) { /* storage unavailable */ }
+    })();
+  </script>
   <script defer src="assets/js/main.js"></script>
   <script type="application/ld+json">
   {
@@ -24,6 +39,7 @@
     "name": "Vengal Reddy Gaddam",
     "jobTitle": "Senior Platform Engineer",
     "url": "https://vengal-work.github.io/",
+    "image": "https://vengal-work.github.io/assets/img/portrait-480.jpg",
     "email": "mailto:vengalwork@gmail.com",
     "address": { "@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN" },
     "alumniOf": "Sathyabama University",
@@ -33,319 +49,418 @@
   </script>
 </head>
 <body>
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3.2l2.66 5.4 5.96.87-4.31 4.2 1.02 5.93L12 16.8l-5.33 2.8 1.02-5.93-4.31-4.2 5.96-.87z"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2.6"/><path d="M8.5 7V5.6A1.6 1.6 0 0 1 10.1 4h3.8a1.6 1.6 0 0 1 1.6 1.6V7M3 12.5h18"/></g></symbol>
+    <symbol id="i-stack" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M12 3.5 3.5 8 12 12.5 20.5 8z"/><path d="M3.5 12.2 12 16.7l8.5-4.5M3.5 16.4 12 20.9l8.5-4.5"/></g></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path fill="currentColor" d="M10 2.8l1.75 4.95L16.7 9.5l-4.95 1.75L10 16.2l-1.75-4.95L3.3 9.5l4.95-1.75zM18 13.6l.9 2.5 2.5.9-2.5.9-.9 2.5-.9-2.5-2.5-.9 2.5-.9z"/></symbol>
+    <symbol id="i-seal" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M12.00 2.60 L14.07 4.27 L16.70 3.86 L17.66 6.34 L20.14 7.30 L19.73 9.93 L21.40 12.00 L19.73 14.07 L20.14 16.70 L17.66 17.66 L16.70 20.14 L14.07 19.73 L12.00 21.40 L9.93 19.73 L7.30 20.14 L6.34 17.66 L3.86 16.70 L4.27 14.07 L2.60 12.00 L4.27 9.93 L3.86 7.30 L6.34 6.34 L7.30 3.86 L9.93 4.27Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8.4 12.2l2.4 2.4 4.8-5"/></symbol>
+    <symbol id="i-envelope" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2.6"/><path d="M3.6 7.2 12 13l8.4-5.8"/></g></symbol>
+    <symbol id="i-appearance" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.4" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="currentColor" d="M12 3.6a8.4 8.4 0 0 0 0 16.8z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M12 21s-6.6-5.7-6.6-11.2a6.6 6.6 0 1 1 13.2 0C18.6 15.3 12 21 12 21z"/><circle cx="12" cy="9.9" r="2.4"/></g></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.2" y="6.2" width="11.6" height="11.6" rx="2.2"/><rect x="9.6" y="9.6" width="4.8" height="4.8" rx=".8"/><path d="M9.5 3.2v3M14.5 3.2v3M9.5 17.8v3M14.5 17.8v3M3.2 9.5h3M3.2 14.5h3M17.8 9.5h3M17.8 14.5h3"/></g></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M7.2 18.5h10a4.1 4.1 0 0 0 .5-8.17A6.1 6.1 0 0 0 6.1 9.4a4.6 4.6 0 0 0 1.1 9.1z"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.2 4.2 7.4v9.2L12 20.8l7.8-4.2V7.4z"/><path d="M4.2 7.4 12 11.7l7.8-4.3M12 11.7v9.1"/></g></symbol>
+    <symbol id="i-wave" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M3 12h3.2l2.3-5.5 4.2 11 3-7.5 1.8 2H21"/></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4.3 16.5a8 8 0 1 1 15.4 0M12 16.5 15.8 11"/></g><circle cx="12" cy="16.5" r="1.3" fill="currentColor"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M8.5 7.5 4 12l4.5 4.5M15.5 7.5 20 12l-4.5 4.5M13.4 5.5l-2.8 13"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.8 9.2 12 4.8l9.2 4.4L12 13.6z"/><path d="M6.6 11.2v4.3c0 1.5 2.4 3 5.4 3s5.4-1.5 5.4-3v-4.3M21.2 9.2v5"/></g></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 20.5H6.6a2 2 0 0 1-2-2V5.5a2 2 0 0 1 2-2h7.2l4.6 4.6V10"/><path d="M8 9h5M8 12.5h3"/><circle cx="16.2" cy="15.8" r="2.9"/><path d="M18.3 17.9l2.3 2.3"/></g></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M5.5 19.5v-6M10 19.5V5.5M14.5 19.5v-9M19 19.5v-4"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.4 16.6v-5.4a5.6 5.6 0 0 1 11.2 0v5.4l1.6 1.7H4.8z"/><path d="M10 20.4a2.2 2.2 0 0 0 4 0"/></g></symbol>
+    <symbol id="i-chevron" viewBox="0 0 10 16"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M2.2 2 8 8l-5.8 6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7.5 16.5l9-9M9 7.5h7.5V15"/></symbol>
+  </svg>
+
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header" id="top">
-    <nav class="nav container" aria-label="Primary">
-      <a class="brand" href="#top" aria-label="Vengal Reddy Gaddam, home">
-        <span class="brand-mark" aria-hidden="true">VG</span>
-        <span class="brand-name">Vengal Reddy Gaddam</span>
+  <div class="app">
+    <!-- Sidebar (desktop): modelled on macOS System Settings -->
+    <aside class="sidebar">
+      <a class="account side-link" href="#profile">
+        <picture>
+          <source srcset="assets/img/portrait-120.webp" type="image/webp">
+          <img class="account-photo" src="assets/img/portrait-120.jpg" width="44" height="44" alt="">
+        </picture>
+        <span class="account-text">
+          <span class="account-name">Vengal Reddy Gaddam</span>
+          <span class="account-sub">Senior Platform Engineer</span>
+        </span>
       </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
-        <span class="sr-only">Open menu</span><span class="bar"></span><span class="bar"></span>
-      </button>
-      <ul class="nav-links" id="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#certifications">Certifications</a></li>
-        <li><a class="nav-cta" href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main id="main">
-    <!-- Hero -->
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-bg" aria-hidden="true">
-        <span class="blob blob-a"></span><span class="blob blob-b"></span><span class="blob blob-c"></span>
-        <span class="grid"></span>
-      </div>
-      <div class="container hero-inner">
-        <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span>Bengaluru, India · AWS Certified (SA · ML Specialty)</p>
-        <h1 id="hero-title" class="hero-title">Vengal Reddy Gaddam</h1>
-        <p class="hero-headline">
-          Senior Platform Engineer ·
-          <span class="rotator" aria-live="polite" data-words='["AI/ML Platforms","MLOps on AWS","GenAI &amp; Agents","Developer Platforms","Reliability &amp; FinOps"]'>AI/ML Platforms</span>
-        </p>
-        <p class="hero-lede">
-          I take AI, ML and cloud systems from business problem to production on AWS. I build self-service platforms with
-          guardrails, observability and cost control built in, and I make AI agents part of how software gets delivered,
-          with humans in control.
-        </p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="#experience">Explore my work</a>
-          <a class="btn btn-ghost" href="mailto:vengalwork@gmail.com">Get in touch</a>
-        </div>
-        <ul class="stats">
-          <li class="stat"><strong>8</strong><span>years across five companies</span></li>
-          <li class="stat"><strong>1,000+</strong><span>engineering teams on a self-service Kafka platform</span></li>
-          <li class="stat"><strong>~57%</strong><span>lower S3 spend on a multi-petabyte estate</span></li>
-          <li class="stat"><strong>~40%</strong><span>less alert noise with SLOs &amp; error budgets</span></li>
+      <nav aria-label="Sidebar">
+        <ul class="side-group">
+          <li><a class="side-link" href="#highlights"><span class="tile t-orange"><svg><use href="#i-star"/></svg></span>Highlights</a></li>
+          <li><a class="side-link" href="#experience"><span class="tile t-blue"><svg><use href="#i-briefcase"/></svg></span>Experience</a></li>
+          <li><a class="side-link" href="#work"><span class="tile t-indigo"><svg><use href="#i-stack"/></svg></span>Selected work</a></li>
         </ul>
-      </div>
-    </section>
+        <ul class="side-group">
+          <li><a class="side-link" href="#skills"><span class="tile t-purple"><svg><use href="#i-sparkles"/></svg></span>Skills</a></li>
+          <li><a class="side-link" href="#credentials"><span class="tile t-green"><svg><use href="#i-seal"/></svg></span>Credentials</a></li>
+        </ul>
+        <ul class="side-group">
+          <li><a class="side-link" href="#contact"><span class="tile t-teal"><svg><use href="#i-envelope"/></svg></span>Contact</a></li>
+          <li><a class="side-link" href="#appearance"><span class="tile t-gray"><svg><use href="#i-appearance"/></svg></span>Appearance</a></li>
+        </ul>
+      </nav>
+    </aside>
 
-    <!-- About -->
-    <section class="section" id="about" aria-labelledby="about-title">
-      <div class="container about">
-        <div class="about-text reveal">
-          <p class="kicker">About</p>
-          <h2 id="about-title" class="section-title">Platforms that let engineers ship <span class="grad">fast and safely</span></h2>
-          <p>
-            Over eight years I've moved from IT-operations automation to leading a three-team AI/ML Platform organisation
-            (model training, freespace segmentation and data engineering) for autonomous-driving perception on AWS.
-          </p>
-          <p>
-            Along the way I've built a self-service Kafka platform for 1,000+ teams in a Tier-1 bank, an enterprise
-            multi-tenant MLOps platform, golden-image and network foundations across AWS accounts, and agentic
-            workflows that take a GitHub issue all the way to a reviewed pull request.
-          </p>
-        </div>
-        <div class="focus-grid">
-          <article class="card focus reveal">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
-            <h3>AI/ML platforms &amp; MLOps</h3>
-            <p>GPU pipelines on AWS Batch and Step Functions, model serving on Kubernetes and SageMaker, MLflow tracking and evaluation gates.</p>
-          </article>
-          <article class="card focus reveal">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>
-            <h3>GenAI &amp; agents</h3>
-            <p>Agentic SDLC with human approval and LLM-as-a-judge, RAG on Amazon Bedrock, MCP, Strands Agents and AgentCore.</p>
-          </article>
-          <article class="card focus reveal">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/><path d="M3 17.5l9 5 9-5"/></svg>
-            <h3>Developer platforms</h3>
-            <p>Pull-request-driven self-service, compliance as code, GitHub Actions with security gates, Terraform and Ansible.</p>
-          </article>
-          <article class="card focus reveal">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-6"/><circle cx="12" cy="18" r="1.5"/></svg>
-            <h3>Reliability &amp; FinOps</h3>
-            <p>SLOs and error budgets, OpenTelemetry, Datadog and Prometheus; S3 Inventory analytics, Spot with checkpointing, Graviton.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience -->
-    <section class="section section-alt" id="experience" aria-labelledby="experience-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="kicker">Experience</p>
-          <h2 id="experience-title" class="section-title">Eight years, five companies, <span class="grad">one direction</span></h2>
-        </div>
-        <ol class="timeline">
-          <li class="tl-item reveal">
-            <div class="tl-logo"><img src="assets/img/logos/bmw.png" alt="BMW Group logo" width="76" height="60" loading="lazy"></div>
-            <div class="tl-body card">
-              <div class="tl-head">
-                <div><h3>Senior Manager, AI/ML Platform</h3><p class="tl-org">BMW TechWorks India (BMW Group) · Bengaluru</p></div>
-                <span class="tl-date">Nov 2025 – Dec 2026</span>
-              </div>
-              <ul class="tl-points">
-                <li>Led a three-team AI/ML Platform organisation (model training, freespace segmentation, data engineering) for autonomous-driving perception on AWS.</li>
-                <li>Implemented <em>AI as a process</em>: an agentic SDLC on GitHub Actions with a human-in-the-loop plan approval and an LLM-as-a-judge, from issue to review-ready PR with a full audit trail.</li>
-                <li>Built a RAG service on Amazon Bedrock with OpenSearch Serverless, and an event-driven Bedrock story-point estimator.</li>
-                <li>Orchestrated multi-stage perception pipelines on AWS Batch and Step Functions with Spot checkpointing; secure ML CI/CD with hash-based change detection.</li>
-                <li>Owned observability (SLOs, error budgets, ~40% less alert noise) and FinOps (~57% lower S3 spend, ~77% projected compute reduction).</li>
-              </ul>
-              <ul class="tags"><li>Bedrock</li><li>Step Functions</li><li>AWS Batch</li><li>SageMaker</li><li>MLflow</li><li>Datadog</li><li>OpenTelemetry</li></ul>
-            </div>
-          </li>
-          <li class="tl-item reveal">
-            <div class="tl-logo"><img src="assets/img/logos/cba.png" alt="Commonwealth Bank logo" width="92" height="60" loading="lazy"></div>
-            <div class="tl-body card">
-              <div class="tl-head">
-                <div><h3>Platform Engineer</h3><p class="tl-org">Commonwealth Bank of Australia · Bengaluru</p></div>
-                <span class="tl-date">Dec 2024 – Nov 2025</span>
-              </div>
-              <ul class="tl-points">
-                <li>Led design and delivery of a self-service Kafka platform that let 1,000+ engineering teams provision topics, ACLs and schemas through GitHub Actions.</li>
-                <li>Made provisioning pull-request driven: automated reviewer assignment, schema validation and approvals took deployments from days to minutes.</li>
-                <li>Turned banking compliance requirements into automated guardrails with Python checks in every PR, with full auditability.</li>
-                <li>Replaced TeamCity/Octopus with GitHub Actions (security scanning, policy enforcement, environment gates); hybrid infrastructure with Terraform and Ansible.</li>
-              </ul>
-              <ul class="tags"><li>Kafka</li><li>Schema Registry</li><li>GitHub Actions</li><li>Terraform</li><li>Ansible</li><li>Prometheus</li><li>Go</li></ul>
-            </div>
-          </li>
-          <li class="tl-item reveal">
-            <div class="tl-logo"><img src="assets/img/logos/cargill.png" alt="Cargill logo" width="112" height="60" loading="lazy"></div>
-            <div class="tl-body card">
-              <div class="tl-head">
-                <div><h3>Machine Learning Platform Engineer</h3><p class="tl-org">Cargill · Bengaluru</p></div>
-                <span class="tl-date">Apr 2022 – Dec 2024</span>
-              </div>
-              <ul class="tl-points">
-                <li>Designed and operated a multi-tenant MLOps platform on Kubernetes with RBAC, namespace isolation and network-policy segmentation.</li>
-                <li>Built pull-request-driven onboarding: a team's config file provisions IAM roles, S3 buckets and SageMaker access on merge, with no manual steps.</li>
-                <li>Shipped zero-downtime prediction services; codified model serving with CloudFormation and CDK, and cross-account SageMaker and ECR with Terraform.</li>
-                <li>Automated real-time ETL with Glue and Lambda on S3 events; instrumented training and inference with Prometheus and tracing.</li>
-              </ul>
-              <ul class="tags"><li>Kubernetes</li><li>SageMaker</li><li>AWS CDK</li><li>CloudFormation</li><li>Glue</li><li>Prometheus</li></ul>
-            </div>
-          </li>
-          <li class="tl-item reveal">
-            <div class="tl-logo"><img src="assets/img/logos/infosys.png" alt="Infosys logo" width="116" height="60" loading="lazy"></div>
-            <div class="tl-body card">
-              <div class="tl-head">
-                <div><h3>Associate Consultant, Cloud &amp; DevOps</h3><p class="tl-org">Infosys · India</p></div>
-                <span class="tl-date">Jun 2021 – Mar 2022</span>
-              </div>
-              <ul class="tl-points">
-                <li>Built golden-image pipelines with EC2 Image Builder and Lambda for consistent, hardened AMIs.</li>
-                <li>Codified multi-account AWS network foundations (VPCs, subnets, segmentation) as modular Terraform.</li>
-                <li>Ran Kubernetes operations end to end (autoscaling, RBAC, failure recovery, rollouts) and Jenkins CI/CD with Docker build environments.</li>
-              </ul>
-              <ul class="tags"><li>EC2 Image Builder</li><li>Terraform</li><li>Kubernetes</li><li>Jenkins</li><li>boto3</li></ul>
-            </div>
-          </li>
-          <li class="tl-item reveal">
-            <div class="tl-logo"><img src="assets/img/logos/cognizant.png" alt="Cognizant logo" width="179" height="60" loading="lazy"></div>
-            <div class="tl-body card">
-              <div class="tl-head">
-                <div><h3>Programmer Analyst, Infrastructure &amp; Automation</h3><p class="tl-org">Cognizant · India</p></div>
-                <span class="tl-date">Dec 2018 – Jun 2021</span>
-              </div>
-              <ul class="tl-points">
-                <li>Turned SCOM and SolarWinds alerts into ServiceNow incidents automatically with Python integrations, reducing MTTD.</li>
-                <li>Configured NLP to classify alert text and route it to the right automation workflow through YAML-based orchestration.</li>
-                <li>Supported delivery with Terraform-provisioned EC2 environments, Jenkins pipelines and standardised Docker images.</li>
-              </ul>
-              <ul class="tags"><li>ServiceNow</li><li>SCOM</li><li>SolarWinds</li><li>Python</li><li>Terraform</li><li>Docker</li></ul>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- Selected work -->
-    <section class="section" id="work" aria-labelledby="work-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="kicker">Selected work</p>
-          <h2 id="work-title" class="section-title">Systems I've designed and <span class="grad">shipped</span></h2>
-          <p class="section-sub">Code samples and detailed case studies are available on request.</p>
-        </div>
-        <div class="work-grid">
-          <article class="card work reveal">
-            <p class="work-org">BMW TechWorks India</p>
-            <h3>AI as a process: agentic SDLC</h3>
-            <p>A GitHub issue becomes a structured intent and an execution plan. A human approves the plan before any code is written, sub-agents build it, and an LLM judge checks the result against the acceptance criteria.</p>
-            <ul class="tags"><li>GitHub Actions</li><li>LLM agents</li><li>HITL</li><li>LLM-as-a-judge</li></ul>
-          </article>
-          <article class="card work reveal">
-            <p class="work-org">BMW TechWorks India</p>
-            <h3>RAG service on Amazon Bedrock</h3>
-            <p>Step Functions ingestion (chunking, embeddings, metadata) into OpenSearch Serverless, with retrieval and generation APIs on ECS Fargate that give grounded, source-cited answers.</p>
-            <ul class="tags"><li>Bedrock</li><li>OpenSearch Serverless</li><li>Step Functions</li><li>Fargate</li></ul>
-          </article>
-          <article class="card work reveal">
-            <p class="work-org">BMW TechWorks India</p>
-            <h3>LLM story-point estimator</h3>
-            <p>EventBridge → SQS with DLQ → a capped-concurrency Step Functions Map → a Lambda scoring each story against a rubric, written out as Parquet for Athena. Sized at about $140 a month for 30K stories.</p>
-            <ul class="tags"><li>EventBridge</li><li>SQS</li><li>Lambda</li><li>Athena</li></ul>
-          </article>
-          <article class="card work reveal">
-            <p class="work-org">BMW TechWorks India</p>
-            <h3>Spot-tolerant perception pipelines</h3>
-            <p>Multi-stage GPU and CPU pipelines on AWS Batch and Step Functions, with per-stage retries, application-level checkpointing and right-sizing (g6 vs p4d, Graviton3).</p>
-            <ul class="tags"><li>AWS Batch</li><li>Spot</li><li>CloudFormation</li><li>Graviton</li></ul>
-          </article>
-          <article class="card work reveal">
-            <p class="work-org">BMW TechWorks India</p>
-            <h3>Streaming session listener</h3>
-            <p>A Lambda that stream-parses an ~11 GB session file at ~20 MB of memory, then opens GitHub PRs, posts to Teams, logs to Confluence and advances an S3 watermark.</p>
-            <ul class="tags"><li>Lambda</li><li>Python</li><li>GitHub API</li></ul>
-          </article>
-          <article class="card work reveal">
-            <p class="work-org">Commonwealth Bank of Australia</p>
-            <h3>Self-service Kafka platform</h3>
-            <p>PR-driven provisioning of topics, ACLs and schemas for 1,000+ teams, with compliance guardrails, automated reviewers and approvals, and Grafana/Prometheus reliability targets.</p>
-            <ul class="tags"><li>Kafka</li><li>GitHub Actions</li><li>Python</li><li>Grafana</li></ul>
-          </article>
-          <article class="card work reveal">
-            <p class="work-org">Cargill</p>
-            <h3>Multi-tenant MLOps platform</h3>
-            <p>Self-service onboarding, namespace isolation and zero-downtime model serving on Kubernetes, with cross-account SageMaker, ECR and S3-triggered ETL.</p>
-            <ul class="tags"><li>Kubernetes</li><li>SageMaker</li><li>CDK</li><li>Terraform</li></ul>
-          </article>
-          <article class="card work reveal">
-            <p class="work-org">Cognizant</p>
-            <h3>Alert-to-incident automation</h3>
-            <p>SCOM and SolarWinds alerts classified by NLP, routed by YAML workflows and raised as ServiceNow incidents, so nobody had to raise tickets by hand.</p>
-            <ul class="tags"><li>ServiceNow</li><li>Python</li><li>NLP</li><li>YAML</li></ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills -->
-    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="kicker">Skills</p>
-          <h2 id="skills-title" class="section-title">Tools of the <span class="grad">trade</span></h2>
-        </div>
-        <div class="skills-grid">
-          <div class="card skill-group reveal"><h3>GenAI &amp; agents</h3><ul class="chips"><li>Amazon Bedrock</li><li>RAG</li><li>Embeddings</li><li>OpenSearch Serverless</li><li>Multi-agent workflows</li><li>MCP</li><li>Strands Agents</li><li>AgentCore</li><li>LLM-as-a-judge</li><li>Langfuse</li></ul></div>
-          <div class="card skill-group reveal"><h3>MLOps</h3><ul class="chips"><li>SageMaker</li><li>AWS Batch (GPU)</li><li>Step Functions</li><li>MLflow</li><li>Model serving</li><li>Model monitoring &amp; drift</li><li>Apache Airflow</li></ul></div>
-          <div class="card skill-group reveal"><h3>Cloud &amp; IaC</h3><ul class="chips"><li>AWS</li><li>EC2 · VPC · IAM</li><li>ECS / Fargate</li><li>Lambda</li><li>Glue · Athena</li><li>EventBridge · SQS</li><li>Terraform</li><li>CloudFormation</li><li>AWS CDK</li><li>Ansible</li></ul></div>
-          <div class="card skill-group reveal"><h3>Platforms &amp; CI/CD</h3><ul class="chips"><li>Kubernetes / EKS</li><li>Docker</li><li>Helm</li><li>GitHub Actions</li><li>Jenkins</li><li>AWS CodePipeline</li><li>GitOps</li></ul></div>
-          <div class="card skill-group reveal"><h3>Data &amp; streaming</h3><ul class="chips"><li>Apache Kafka</li><li>Schema Registry</li><li>Glue &amp; Lambda ETL</li><li>Temporal</li></ul></div>
-          <div class="card skill-group reveal"><h3>Observability &amp; FinOps</h3><ul class="chips"><li>Datadog</li><li>Prometheus</li><li>Grafana</li><li>OpenTelemetry</li><li>CloudWatch</li><li>SLOs</li><li>S3 Intelligent-Tiering</li><li>Spot &amp; Graviton</li></ul></div>
-          <div class="card skill-group reveal"><h3>Languages</h3><ul class="chips"><li>Python</li><li>Go</li><li>JavaScript</li><li>Bash</li><li>SQL</li></ul></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Certifications & education -->
-    <section class="section" id="certifications" aria-labelledby="certs-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="kicker">Certifications &amp; education</p>
-          <h2 id="certs-title" class="section-title">Credentials</h2>
-        </div>
-        <div class="cert-grid">
-          <a class="card cert reveal" href="https://cp.certmetrics.com/amazon/en/public/verify/credential/65183aa4a3c84051a89d72da98594794" target="_blank" rel="noopener">
-            <span class="cert-badge" aria-hidden="true">SA</span>
-            <span><strong>AWS Certified Solutions Architect – Associate</strong><span class="cert-meta">Amazon Web Services · Verify credential ↗</span></span>
+    <div class="pane">
+      <!-- Toolbar: section title on desktop, name + section pills on mobile -->
+      <header class="toolbar" id="toolbar">
+        <div class="toolbar-row">
+          <a class="toolbar-brand" href="#profile">
+            <picture>
+              <source srcset="assets/img/portrait-120.webp" type="image/webp">
+              <img src="assets/img/portrait-120.jpg" width="28" height="28" alt="">
+            </picture>
+            <span>Vengal Reddy Gaddam</span>
           </a>
-          <a class="card cert reveal" href="https://cp.certmetrics.com/amazon/en/public/verify/credential/ef1f41f9f66342fe8126a7e390782f1d" target="_blank" rel="noopener">
-            <span class="cert-badge" aria-hidden="true">ML</span>
-            <span><strong>AWS Certified Machine Learning – Specialty</strong><span class="cert-meta">Amazon Web Services · Verify credential ↗</span></span>
-          </a>
-          <div class="card cert reveal">
-            <span class="cert-badge edu" aria-hidden="true">BE</span>
-            <span><strong>B.E., Electronics &amp; Communication Engineering</strong><span class="cert-meta">Sathyabama University · 2014 – 2018</span></span>
-          </div>
+          <p class="toolbar-title" id="toolbar-title" aria-hidden="true">Profile</p>
+          <a class="pill" href="mailto:vengalwork@gmail.com">Get in touch</a>
         </div>
-      </div>
-    </section>
+        <nav class="local-nav" aria-label="Sections, compact">
+          <a href="#highlights">Highlights</a>
+          <a href="#experience">Experience</a>
+          <a href="#work">Work</a>
+          <a href="#skills">Skills</a>
+          <a href="#credentials">Credentials</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
 
-    <!-- Contact -->
-    <section class="section" id="contact" aria-labelledby="contact-title">
-      <div class="container">
-        <div class="contact card reveal">
-          <div>
-            <p class="kicker">Contact</p>
-            <h2 id="contact-title" class="section-title">Let's build something <span class="grad">reliable</span></h2>
-            <p>Happy to talk about AI/ML platforms, MLOps, GenAI engineering and developer platforms.</p>
+      <main id="main" class="content">
+        <!-- Profile -->
+        <section id="profile" class="profile" data-title="Profile" aria-labelledby="name">
+          <picture class="portrait">
+            <source srcset="assets/img/portrait-480.webp" type="image/webp">
+            <img src="assets/img/portrait-480.jpg" width="160" height="160" alt="Portrait of Vengal Reddy Gaddam" fetchpriority="high">
+          </picture>
+          <h1 id="name">Vengal Reddy Gaddam</h1>
+          <p class="role">Senior Platform Engineer</p>
+          <p class="tagline">I build AI/ML platforms on AWS: GPU pipelines, MLOps, GenAI agents and the developer self-service around them, with guardrails, observability and cost control built in.</p>
+          <ul class="meta">
+            <li><svg><use href="#i-pin"/></svg>Bengaluru, India</li>
+            <li><svg><use href="#i-seal"/></svg>Two AWS certifications</li>
+          </ul>
+          <div class="actions">
+            <a class="btn" href="mailto:vengalwork@gmail.com">Get in touch</a>
+            <a class="link-chevron" href="#experience">View experience</a>
           </div>
-          <div class="contact-actions">
-            <a class="btn btn-primary" href="mailto:vengalwork@gmail.com">vengalwork@gmail.com</a>
-            <a class="btn btn-ghost" href="https://github.com/vengal-work" rel="me">github.com/vengal-work</a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>© <span id="year">2026</span> Vengal Reddy Gaddam · Hand-built with HTML &amp; CSS, hosted on GitHub Pages.</p>
-      <p class="fine">Company logos are trademarks of their respective owners, shown only to identify employers.</p>
+          <h2 class="group-label">About</h2>
+          <div class="group">
+            <div class="cell-text">
+              <p>Over eight years I've moved from IT-operations automation at Cognizant to leading a three-team AI/ML Platform organisation for autonomous-driving perception at BMW TechWorks India.</p>
+              <p>In between, I built AWS foundations at Infosys, a multi-tenant MLOps platform at Cargill and a self-service Kafka platform used by 1,000+ engineering teams at Commonwealth Bank of Australia. Lately I make AI agents part of how software gets delivered, with a human approving every plan.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Highlights -->
+        <section id="highlights" class="section" data-title="Highlights" aria-labelledby="highlights-title">
+          <div class="section-head">
+            <h2 class="section-title" id="highlights-title">Highlights</h2>
+            <p class="section-sub">A few numbers from the last eight years.</p>
+          </div>
+          <div class="bento">
+            <article class="stat wide reveal" style="--g: linear-gradient(90deg, #0071e3, #a259ff)">
+              <p class="stat-label">Experience</p>
+              <p class="stat-value">8 years</p>
+              <p class="stat-caption">across five companies, from IT automation to leading AI/ML platform teams.</p>
+            </article>
+            <article class="stat wide reveal" style="--g: linear-gradient(90deg, #28b463, #0fb5ae)">
+              <p class="stat-label">Developer self-service</p>
+              <p class="stat-value">1,000+ teams</p>
+              <p class="stat-caption">self-provisioning Kafka topics, ACLs and schemas through pull requests.</p>
+            </article>
+            <article class="stat reveal" style="--g: linear-gradient(90deg, #ff9500, #ff2d55)">
+              <p class="stat-label">S3 spend</p>
+              <p class="stat-value">~57%</p>
+              <p class="stat-caption">lower, on a multi-petabyte estate.</p>
+            </article>
+            <article class="stat reveal" style="--g: linear-gradient(90deg, #5856d6, #d14bf0)">
+              <p class="stat-label">Alert noise</p>
+              <p class="stat-value">~40%</p>
+              <p class="stat-caption">less, with SLOs and smarter thresholds.</p>
+            </article>
+            <article class="stat reveal" style="--g: linear-gradient(90deg, #0aa5e0, #34c759)">
+              <p class="stat-label">Compute cost</p>
+              <p class="stat-value">~77%</p>
+              <p class="stat-caption">projected cut via Spot, right-sizing and Graviton.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="section" data-title="Experience" aria-labelledby="experience-title">
+          <div class="section-head">
+            <h2 class="section-title" id="experience-title">Experience</h2>
+            <p class="section-sub">Select a role to see what I did there.</p>
+          </div>
+          <ul class="group inset-icon">
+            <li class="row-item" data-open>
+              <button class="row" type="button" aria-expanded="true" aria-controls="xp-bmw">
+                <img class="app-icon" src="assets/img/icons/bmw.png" width="42" height="42" alt="">
+                <span class="row-main"><span class="row-title">Senior Manager, AI/ML Platform</span><span class="row-sub">BMW TechWorks India (BMW Group) · Bengaluru<span class="m-only"> · 2025 – 2026</span></span></span>
+                <span class="row-trail">2025 – 2026</span>
+                <svg class="chev"><use href="#i-chevron"/></svg>
+              </button>
+              <div class="collapse" id="xp-bmw"><div class="collapse-inner"><div class="details">
+                <ul class="points">
+                  <li>Led a three-team AI/ML Platform organisation (model training, freespace segmentation, data engineering) for autonomous-driving perception on AWS.</li>
+                  <li>Implemented <strong>AI as a process</strong>: an agentic SDLC on GitHub Actions with a human-in-the-loop plan approval and an LLM-as-a-judge, from issue to review-ready pull request with a full audit trail.</li>
+                  <li>Built a RAG service on Amazon Bedrock with OpenSearch Serverless, and an event-driven Bedrock story-point estimator.</li>
+                  <li>Orchestrated multi-stage perception pipelines on AWS Batch and Step Functions with Spot checkpointing, and secure ML CI/CD with hash-based change detection.</li>
+                  <li>Owned observability (SLOs, error budgets, ~40% less alert noise) and FinOps (~57% lower S3 spend, ~77% projected compute reduction).</li>
+                </ul>
+                <ul class="chips"><li>Amazon Bedrock</li><li>Step Functions</li><li>AWS Batch</li><li>SageMaker</li><li>MLflow</li><li>Datadog</li><li>OpenTelemetry</li></ul>
+              </div></div></div>
+            </li>
+            <li class="row-item">
+              <button class="row" type="button" aria-expanded="false" aria-controls="xp-cba">
+                <img class="app-icon" src="assets/img/icons/cba.png" width="42" height="42" alt="">
+                <span class="row-main"><span class="row-title">Platform Engineer</span><span class="row-sub">Commonwealth Bank of Australia · Bengaluru<span class="m-only"> · 2024 – 2025</span></span></span>
+                <span class="row-trail">2024 – 2025</span>
+                <svg class="chev"><use href="#i-chevron"/></svg>
+              </button>
+              <div class="collapse" id="xp-cba"><div class="collapse-inner"><div class="details">
+                <ul class="points">
+                  <li>Led design and delivery of a self-service Kafka platform that let 1,000+ engineering teams provision topics, ACLs and schemas through GitHub Actions.</li>
+                  <li>Made provisioning pull-request driven: automated reviewer assignment, schema validation and approvals took deployments from days to minutes.</li>
+                  <li>Turned banking compliance requirements into automated guardrails, with Python checks on every pull request and full auditability.</li>
+                  <li>Replaced TeamCity and Octopus with GitHub Actions (security scanning, policy enforcement, environment gates), and provisioned hybrid infrastructure with Terraform and Ansible.</li>
+                </ul>
+                <ul class="chips"><li>Apache Kafka</li><li>Schema Registry</li><li>GitHub Actions</li><li>Terraform</li><li>Ansible</li><li>Prometheus</li><li>Go</li></ul>
+              </div></div></div>
+            </li>
+            <li class="row-item">
+              <button class="row" type="button" aria-expanded="false" aria-controls="xp-cargill">
+                <img class="app-icon" src="assets/img/icons/cargill.png" width="42" height="42" alt="">
+                <span class="row-main"><span class="row-title">Machine Learning Platform Engineer</span><span class="row-sub">Cargill · Bengaluru<span class="m-only"> · 2022 – 2024</span></span></span>
+                <span class="row-trail">2022 – 2024</span>
+                <svg class="chev"><use href="#i-chevron"/></svg>
+              </button>
+              <div class="collapse" id="xp-cargill"><div class="collapse-inner"><div class="details">
+                <ul class="points">
+                  <li>Designed and operated a multi-tenant MLOps platform on Kubernetes with RBAC, namespace isolation and network-policy segmentation.</li>
+                  <li>Built pull-request-driven onboarding: a team's config file provisions IAM roles, S3 buckets and SageMaker access on merge, with no manual steps.</li>
+                  <li>Shipped zero-downtime prediction services, codified model serving with CloudFormation and CDK, and managed cross-account SageMaker and ECR with Terraform.</li>
+                  <li>Automated real-time ETL with Glue and Lambda on S3 events, and instrumented training and inference with Prometheus and tracing.</li>
+                </ul>
+                <ul class="chips"><li>Kubernetes</li><li>SageMaker</li><li>AWS CDK</li><li>CloudFormation</li><li>AWS Glue</li><li>Prometheus</li></ul>
+              </div></div></div>
+            </li>
+            <li class="row-item">
+              <button class="row" type="button" aria-expanded="false" aria-controls="xp-infosys">
+                <img class="app-icon" src="assets/img/icons/infosys.png" width="42" height="42" alt="">
+                <span class="row-main"><span class="row-title">Associate Consultant, Cloud &amp; DevOps</span><span class="row-sub">Infosys · India<span class="m-only"> · 2021 – 2022</span></span></span>
+                <span class="row-trail">2021 – 2022</span>
+                <svg class="chev"><use href="#i-chevron"/></svg>
+              </button>
+              <div class="collapse" id="xp-infosys"><div class="collapse-inner"><div class="details">
+                <ul class="points">
+                  <li>Built golden-image pipelines with EC2 Image Builder and Lambda for consistent, hardened AMIs.</li>
+                  <li>Codified multi-account AWS network foundations (VPCs, subnets, segmentation) as modular Terraform.</li>
+                  <li>Ran Kubernetes operations end to end (autoscaling, RBAC, failure recovery, rollouts) and Jenkins CI/CD with Docker build environments.</li>
+                </ul>
+                <ul class="chips"><li>EC2 Image Builder</li><li>Terraform</li><li>Kubernetes</li><li>Jenkins</li><li>boto3</li></ul>
+              </div></div></div>
+            </li>
+            <li class="row-item">
+              <button class="row" type="button" aria-expanded="false" aria-controls="xp-cognizant">
+                <img class="app-icon" src="assets/img/icons/cognizant.png" width="42" height="42" alt="">
+                <span class="row-main"><span class="row-title">Programmer Analyst, Infrastructure &amp; Automation</span><span class="row-sub">Cognizant · India<span class="m-only"> · 2018 – 2021</span></span></span>
+                <span class="row-trail">2018 – 2021</span>
+                <svg class="chev"><use href="#i-chevron"/></svg>
+              </button>
+              <div class="collapse" id="xp-cognizant"><div class="collapse-inner"><div class="details">
+                <ul class="points">
+                  <li>Turned SCOM and SolarWinds alerts into ServiceNow incidents automatically with Python integrations, reducing MTTD.</li>
+                  <li>Configured NLP to classify alert text and route it to the right automation workflow through YAML-based orchestration.</li>
+                  <li>Supported delivery with Terraform-provisioned EC2 environments, Jenkins pipelines and standardised Docker images.</li>
+                </ul>
+                <ul class="chips"><li>ServiceNow</li><li>SCOM</li><li>SolarWinds</li><li>Python</li><li>Terraform</li><li>Docker</li></ul>
+              </div></div></div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Selected work -->
+        <section id="work" class="section" data-title="Selected work" aria-labelledby="work-title">
+          <div class="section-head section-head-row">
+            <div>
+              <h2 class="section-title" id="work-title">Selected work</h2>
+              <p class="section-sub">Systems I designed and shipped. Case studies on request.</p>
+            </div>
+            <fieldset class="segmented" style="--n: 5">
+              <legend class="sr-only">Filter by company</legend>
+              <input type="radio" name="work-filter" id="wf-all" value="all" checked><label for="wf-all">All</label>
+              <input type="radio" name="work-filter" id="wf-bmw" value="bmw"><label for="wf-bmw">BMW</label>
+              <input type="radio" name="work-filter" id="wf-cba" value="cba"><label for="wf-cba">CBA</label>
+              <input type="radio" name="work-filter" id="wf-cargill" value="cargill"><label for="wf-cargill">Cargill</label>
+              <input type="radio" name="work-filter" id="wf-cognizant" value="cognizant"><label for="wf-cognizant">Cognizant</label>
+              <span class="thumb" aria-hidden="true"></span>
+            </fieldset>
+          </div>
+          <p class="sr-only" role="status" id="work-status"></p>
+          <div class="cards">
+            <article class="card reveal" data-org="bmw">
+              <span class="tile t-purple"><svg><use href="#i-sparkles"/></svg></span>
+              <p class="card-org">BMW TechWorks India</p>
+              <h3>AI as a process</h3>
+              <p>A GitHub issue becomes a structured intent and a plan. A human approves the plan before any code is written, sub-agents build it, and an LLM judge checks the result against the acceptance criteria.</p>
+              <ul class="chips"><li>GitHub Actions</li><li>LLM agents</li><li>Human in the loop</li><li>LLM-as-a-judge</li></ul>
+            </article>
+            <article class="card reveal" data-org="bmw">
+              <span class="tile t-blue"><svg><use href="#i-doc"/></svg></span>
+              <p class="card-org">BMW TechWorks India</p>
+              <h3>RAG service on Amazon Bedrock</h3>
+              <p>Step Functions ingestion (chunking, embeddings, metadata) into OpenSearch Serverless, with retrieval and generation APIs on ECS Fargate that give grounded, source-cited answers.</p>
+              <ul class="chips"><li>Bedrock</li><li>OpenSearch Serverless</li><li>Step Functions</li><li>Fargate</li></ul>
+            </article>
+            <article class="card reveal" data-org="bmw">
+              <span class="tile t-orange"><svg><use href="#i-chart"/></svg></span>
+              <p class="card-org">BMW TechWorks India</p>
+              <h3>LLM story-point estimator</h3>
+              <p>EventBridge, SQS with a dead-letter queue and a capped-concurrency Step Functions Map feed a Lambda that scores each story against a rubric, written to Parquet for Athena. Sized at about $140 a month for 30K stories.</p>
+              <ul class="chips"><li>EventBridge</li><li>SQS</li><li>Lambda</li><li>Athena</li></ul>
+            </article>
+            <article class="card reveal" data-org="bmw">
+              <span class="tile t-indigo"><svg><use href="#i-cpu"/></svg></span>
+              <p class="card-org">BMW TechWorks India</p>
+              <h3>Spot-tolerant perception pipelines</h3>
+              <p>Multi-stage GPU and CPU pipelines on AWS Batch and Step Functions, with per-stage retries, application-level checkpointing and right-sizing (g6 vs p4d, Graviton3).</p>
+              <ul class="chips"><li>AWS Batch</li><li>Spot</li><li>CloudFormation</li><li>Graviton</li></ul>
+            </article>
+            <article class="card reveal" data-org="bmw">
+              <span class="tile t-teal"><svg><use href="#i-wave"/></svg></span>
+              <p class="card-org">BMW TechWorks India</p>
+              <h3>Streaming session listener</h3>
+              <p>A Lambda that stream-parses an ~11 GB session file at ~20 MB of memory, then opens GitHub pull requests, posts to Teams, logs to Confluence and advances an S3 watermark.</p>
+              <ul class="chips"><li>Lambda</li><li>Python</li><li>GitHub API</li></ul>
+            </article>
+            <article class="card reveal" data-org="cba">
+              <span class="tile t-green"><svg><use href="#i-stack"/></svg></span>
+              <p class="card-org">Commonwealth Bank of Australia</p>
+              <h3>Self-service Kafka platform</h3>
+              <p>Pull-request-driven provisioning of topics, ACLs and schemas for 1,000+ teams, with compliance guardrails, automated reviewers and Grafana/Prometheus reliability targets.</p>
+              <ul class="chips"><li>Kafka</li><li>GitHub Actions</li><li>Python</li><li>Grafana</li></ul>
+            </article>
+            <article class="card reveal" data-org="cargill">
+              <span class="tile t-pink"><svg><use href="#i-box"/></svg></span>
+              <p class="card-org">Cargill</p>
+              <h3>Multi-tenant MLOps platform</h3>
+              <p>Self-service onboarding, namespace isolation and zero-downtime model serving on Kubernetes, with cross-account SageMaker and ECR, and S3-triggered ETL.</p>
+              <ul class="chips"><li>Kubernetes</li><li>SageMaker</li><li>CDK</li><li>Terraform</li></ul>
+            </article>
+            <article class="card reveal" data-org="cognizant">
+              <span class="tile t-red"><svg><use href="#i-bell"/></svg></span>
+              <p class="card-org">Cognizant</p>
+              <h3>Alert-to-incident automation</h3>
+              <p>SCOM and SolarWinds alerts classified by NLP, routed by YAML workflows and raised as ServiceNow incidents, so nobody had to raise tickets by hand.</p>
+              <ul class="chips"><li>ServiceNow</li><li>Python</li><li>NLP</li><li>YAML</li></ul>
+            </article>
+          </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section" data-title="Skills" aria-labelledby="skills-title">
+          <div class="section-head">
+            <h2 class="section-title" id="skills-title">Skills</h2>
+          </div>
+          <ul class="group inset-tile">
+            <li><div class="row row-static row-top"><span class="tile t-purple"><svg><use href="#i-sparkles"/></svg></span><div class="row-main"><div class="row-title">GenAI &amp; agents</div><ul class="chips"><li>Amazon Bedrock</li><li>RAG</li><li>Embeddings</li><li>OpenSearch Serverless</li><li>Multi-agent workflows</li><li>MCP</li><li>Strands Agents</li><li>AgentCore</li><li>LLM-as-a-judge</li><li>Langfuse</li></ul></div></div></li>
+            <li><div class="row row-static row-top"><span class="tile t-indigo"><svg><use href="#i-cpu"/></svg></span><div class="row-main"><div class="row-title">MLOps</div><ul class="chips"><li>SageMaker</li><li>AWS Batch (GPU)</li><li>Step Functions</li><li>MLflow</li><li>Model serving</li><li>Monitoring &amp; drift</li><li>Apache Airflow</li></ul></div></div></li>
+            <li><div class="row row-static row-top"><span class="tile t-blue"><svg><use href="#i-cloud"/></svg></span><div class="row-main"><div class="row-title">Cloud &amp; infrastructure as code</div><ul class="chips"><li>AWS</li><li>EC2 · VPC · IAM</li><li>ECS / Fargate</li><li>Lambda</li><li>Glue · Athena</li><li>EventBridge · SQS</li><li>Terraform</li><li>CloudFormation</li><li>AWS CDK</li><li>Ansible</li></ul></div></div></li>
+            <li><div class="row row-static row-top"><span class="tile t-orange"><svg><use href="#i-box"/></svg></span><div class="row-main"><div class="row-title">Platforms &amp; CI/CD</div><ul class="chips"><li>Kubernetes / EKS</li><li>Docker</li><li>Helm</li><li>GitHub Actions</li><li>Jenkins</li><li>AWS CodePipeline</li><li>GitOps</li></ul></div></div></li>
+            <li><div class="row row-static row-top"><span class="tile t-teal"><svg><use href="#i-wave"/></svg></span><div class="row-main"><div class="row-title">Data &amp; streaming</div><ul class="chips"><li>Apache Kafka</li><li>Schema Registry</li><li>Glue &amp; Lambda ETL</li><li>Temporal</li></ul></div></div></li>
+            <li><div class="row row-static row-top"><span class="tile t-green"><svg><use href="#i-gauge"/></svg></span><div class="row-main"><div class="row-title">Observability &amp; FinOps</div><ul class="chips"><li>Datadog</li><li>Prometheus</li><li>Grafana</li><li>OpenTelemetry</li><li>CloudWatch</li><li>SLOs</li><li>S3 Intelligent-Tiering</li><li>Spot &amp; Graviton</li></ul></div></div></li>
+            <li><div class="row row-static row-top"><span class="tile t-gray"><svg><use href="#i-code"/></svg></span><div class="row-main"><div class="row-title">Languages</div><ul class="chips"><li>Python</li><li>Go</li><li>JavaScript</li><li>Bash</li><li>SQL</li></ul></div></div></li>
+          </ul>
+        </section>
+
+        <!-- Credentials -->
+        <section id="credentials" class="section" data-title="Credentials" aria-labelledby="credentials-title">
+          <div class="section-head">
+            <h2 class="section-title" id="credentials-title">Credentials</h2>
+          </div>
+          <h3 class="group-label">Certifications</h3>
+          <ul class="group inset-tile">
+            <li><a class="row" href="https://cp.certmetrics.com/amazon/en/public/verify/credential/65183aa4a3c84051a89d72da98594794" target="_blank" rel="noopener">
+              <span class="tile t-green"><svg><use href="#i-seal"/></svg></span>
+              <span class="row-main"><span class="row-title">AWS Certified Solutions Architect – Associate</span><span class="row-sub">Amazon Web Services</span></span>
+              <span class="row-trail row-trail-link">Verify<svg class="arrow"><use href="#i-arrow"/></svg></span>
+            </a></li>
+            <li><a class="row" href="https://cp.certmetrics.com/amazon/en/public/verify/credential/ef1f41f9f66342fe8126a7e390782f1d" target="_blank" rel="noopener">
+              <span class="tile t-green"><svg><use href="#i-seal"/></svg></span>
+              <span class="row-main"><span class="row-title">AWS Certified Machine Learning – Specialty</span><span class="row-sub">Amazon Web Services</span></span>
+              <span class="row-trail row-trail-link">Verify<svg class="arrow"><use href="#i-arrow"/></svg></span>
+            </a></li>
+          </ul>
+          <h3 class="group-label">Education</h3>
+          <ul class="group inset-tile">
+            <li><div class="row row-static">
+              <span class="tile t-blue"><svg><use href="#i-cap"/></svg></span>
+              <span class="row-main"><span class="row-title">B.E., Electronics &amp; Communication Engineering</span><span class="row-sub">Sathyabama University<span class="m-only"> · 2014 – 2018</span></span></span>
+              <span class="row-trail">2014 – 2018</span>
+            </div></li>
+          </ul>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section" data-title="Contact" aria-labelledby="contact-title">
+          <div class="section-head">
+            <h2 class="section-title" id="contact-title">Contact</h2>
+            <p class="section-sub">Happy to talk about AI/ML platforms, MLOps, GenAI engineering and developer platforms.</p>
+          </div>
+          <ul class="group inset-tile">
+            <li><a class="row" href="mailto:vengalwork@gmail.com">
+              <span class="tile t-blue"><svg><use href="#i-envelope"/></svg></span>
+              <span class="row-main"><span class="row-title">Email</span></span>
+              <span class="row-trail">vengalwork@gmail.com</span>
+              <svg class="chev"><use href="#i-chevron"/></svg>
+            </a></li>
+            <li><a class="row" href="https://github.com/vengal-work" rel="me">
+              <span class="tile t-dark"><svg><use href="#i-code"/></svg></span>
+              <span class="row-main"><span class="row-title">GitHub</span></span>
+              <span class="row-trail">vengal-work</span>
+              <svg class="chev"><use href="#i-chevron"/></svg>
+            </a></li>
+            <li><div class="row row-static">
+              <span class="tile t-red"><svg><use href="#i-pin"/></svg></span>
+              <span class="row-main"><span class="row-title">Location</span></span>
+              <span class="row-trail">Bengaluru, India</span>
+            </div></li>
+          </ul>
+        </section>
+
+        <!-- Appearance -->
+        <section id="appearance" class="section" data-title="Appearance" aria-labelledby="appearance-title">
+          <div class="section-head">
+            <h2 class="section-title" id="appearance-title">Appearance</h2>
+          </div>
+          <div class="group">
+            <div class="row row-static row-wrap">
+              <span class="tile t-gray"><svg><use href="#i-appearance"/></svg></span>
+              <span class="row-main"><span class="row-title" id="appearance-label">Theme</span></span>
+              <fieldset class="segmented" style="--n: 3">
+                <legend class="sr-only">Theme</legend>
+                <input type="radio" name="appearance" id="ap-auto" value="auto" checked><label for="ap-auto">Automatic</label>
+                <input type="radio" name="appearance" id="ap-light" value="light"><label for="ap-light">Light</label>
+                <input type="radio" name="appearance" id="ap-dark" value="dark"><label for="ap-dark">Dark</label>
+                <span class="thumb" aria-hidden="true"></span>
+              </fieldset>
+            </div>
+          </div>
+          <p class="group-footer">Automatic follows your device. Your choice is remembered in this browser only.</p>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>Copyright © <span id="year">2026</span> Vengal Reddy Gaddam. Hand-built with HTML and CSS, hosted on GitHub Pages.</p>
+        <p>Company logos are trademarks of their respective owners and are shown only to identify employers.</p>
+      </footer>
     </div>
-  </footer>
+  </div>
 </body>
 </html>

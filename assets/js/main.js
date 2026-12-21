@@ -1,70 +1,131 @@
-// Small progressive enhancements: header state, mobile menu, rotating headline, scroll reveal, active nav link.
+// Progressive enhancements: appearance switch, segmented controls, expandable rows,
+// work filter, scroll-aware toolbar and navigation, and gentle reveal-on-scroll.
 (() => {
+  const root = document.documentElement;
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // Header gets a border once the page scrolls.
-  const header = document.querySelector('.site-header');
-  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
+  // ---- Segmented controls: slide the thumb to the checked segment ----
+  const syncSegmented = (seg) => {
+    const inputs = [...seg.querySelectorAll('input[type="radio"]')];
+    seg.style.setProperty('--n', String(inputs.length));
+    seg.style.setProperty('--i', String(Math.max(0, inputs.findIndex((input) => input.checked))));
+  };
+  const segments = [...document.querySelectorAll('.segmented')];
+  segments.forEach((seg) => seg.addEventListener('change', () => syncSegmented(seg)));
+
+  // ---- Appearance: Automatic / Light / Dark ----
+  const themeInputs = [...document.querySelectorAll('input[name="appearance"]')];
+  const currentTheme = root.getAttribute('data-theme') || 'auto';
+  themeInputs.forEach((input) => {
+    input.checked = input.value === currentTheme;
+    input.addEventListener('change', () => {
+      const value = input.value;
+      if (value === 'light' || value === 'dark') root.setAttribute('data-theme', value);
+      else root.removeAttribute('data-theme');
+      try {
+        if (value === 'auto') localStorage.removeItem('appearance');
+        else localStorage.setItem('appearance', value);
+      } catch (e) { /* storage unavailable */ }
+    });
+  });
+  segments.forEach(syncSegmented);
+
+  // ---- Expandable experience rows ----
+  document.querySelectorAll('.row-item').forEach((item) => {
+    const button = item.querySelector('button.row');
+    if (!button) return;
+    const setOpen = (open) => {
+      item.classList.toggle('open', open);
+      button.setAttribute('aria-expanded', String(open));
+    };
+    setOpen(item.hasAttribute('data-open'));
+    button.addEventListener('click', () => setOpen(!item.classList.contains('open')));
+  });
+
+  // ---- Selected work: filter by company ----
+  const cards = [...document.querySelectorAll('.card[data-org]')];
+  const status = document.getElementById('work-status');
+  document.querySelectorAll('input[name="work-filter"]').forEach((input) => {
+    input.addEventListener('change', () => {
+      let shown = 0;
+      cards.forEach((card) => {
+        const show = input.value === 'all' || card.dataset.org === input.value;
+        card.hidden = !show;
+        if (show) {
+          shown += 1;
+          card.classList.add('in');
+          if (!reduceMotion) {
+            card.classList.remove('pop');
+            void card.offsetWidth; // restart the animation
+            card.classList.add('pop');
+          }
+        }
+      });
+      if (status) status.textContent = `${shown} ${shown === 1 ? 'project' : 'projects'} shown`;
+    });
+  });
+
+  // ---- Toolbar: hairline once scrolled ----
+  const toolbar = document.getElementById('toolbar');
+  const onScroll = () => toolbar.classList.toggle('scrolled', window.scrollY > 8);
   onScroll();
   window.addEventListener('scroll', onScroll, { passive: true });
 
-  // Mobile menu.
-  const toggle = document.querySelector('.nav-toggle');
-  const links = document.getElementById('nav-links');
-  const setOpen = (open) => {
-    toggle.setAttribute('aria-expanded', String(open));
-    links.classList.toggle('open', open);
-    toggle.querySelector('.sr-only').textContent = open ? 'Close menu' : 'Open menu';
-  };
-  toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
-  links.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
+  // ---- Scroll spy: sidebar, mobile pills and toolbar title ----
+  const sections = [...document.querySelectorAll('main section[id]')];
+  const navLinks = [...document.querySelectorAll('.side-link[href^="#"], .local-nav a[href^="#"]')];
+  const toolbarTitle = document.getElementById('toolbar-title');
+  const localNav = document.querySelector('.local-nav');
 
-  // Rotating words in the headline.
-  const rotator = document.querySelector('.rotator');
-  if (rotator && !reduceMotion) {
-    const words = JSON.parse(rotator.dataset.words || '[]');
-    let i = 0;
-    setInterval(() => {
-      rotator.classList.add('swap');
-      setTimeout(() => {
-        i = (i + 1) % words.length;
-        rotator.textContent = words[i];
-        rotator.classList.remove('swap');
-      }, 350);
-    }, 2600);
+  const centerPill = (id) => {
+    if (!localNav || localNav.offsetParent === null) return;
+    const pill = localNav.querySelector(`a[href="#${id}"]`);
+    if (!pill) return;
+    const left = pill.offsetLeft - (localNav.clientWidth - pill.offsetWidth) / 2;
+    localNav.scrollTo({ left, behavior: reduceMotion ? 'auto' : 'smooth' });
+  };
+
+  const setActive = (id) => {
+    navLinks.forEach((link) => {
+      const on = link.getAttribute('href') === `#${id}`;
+      link.classList.toggle('active', on);
+      if (on) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    });
+    const section = document.getElementById(id);
+    if (toolbarTitle && section) toolbarTitle.textContent = section.dataset.title || '';
+    centerPill(id);
+  };
+
+  if ('IntersectionObserver' in window) {
+    const spy = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => { if (entry.isIntersecting) setActive(entry.target.id); });
+    }, { rootMargin: '-35% 0px -60% 0px' });
+    sections.forEach((section) => spy.observe(section));
   }
 
-  // Reveal sections as they scroll into view.
-  const revealables = document.querySelectorAll('.reveal');
-  if (!('IntersectionObserver' in window) || reduceMotion) {
-    revealables.forEach((el) => el.classList.add('visible'));
+  // ---- Reveal on scroll, staggered within each group ----
+  const revealables = [...document.querySelectorAll('.reveal')];
+  if (reduceMotion || !('IntersectionObserver' in window)) {
+    revealables.forEach((el) => el.classList.add('in'));
   } else {
+    const groups = new Map();
+    revealables.forEach((el) => {
+      const siblings = groups.get(el.parentElement) || [];
+      siblings.push(el);
+      groups.set(el.parentElement, siblings);
+      el.style.setProperty('--delay', `${Math.min(siblings.length - 1, 5) * 0.06}s`);
+    });
     const io = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          io.unobserve(entry.target);
-        }
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
       });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
     revealables.forEach((el) => io.observe(el));
   }
 
-  // Highlight the nav link of the section in view.
-  const navLinks = [...document.querySelectorAll('.nav-links a[href^="#"]')];
-  const sections = navLinks.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
-  if ('IntersectionObserver' in window) {
-    const spy = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        navLinks.forEach((a) => a.classList.toggle('active', a.getAttribute('href') === `#${entry.target.id}`));
-      });
-    }, { rootMargin: '-45% 0px -50% 0px' });
-    sections.forEach((s) => spy.observe(s));
-  }
-
-  // Footer year.
   const year = document.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());
 })();
