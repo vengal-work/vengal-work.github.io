@@ -16,12 +16,23 @@
   // ---- Appearance: Automatic / Light / Dark ----
   const themeInputs = [...document.querySelectorAll('input[name="appearance"]')];
   const currentTheme = root.getAttribute('data-theme') || 'auto';
+  let themeFade = null;
   themeInputs.forEach((input) => {
     input.checked = input.value === currentTheme;
     input.addEventListener('change', () => {
       const value = input.value;
-      if (value === 'light' || value === 'dark') root.setAttribute('data-theme', value);
-      else root.removeAttribute('data-theme');
+      const apply = () => {
+        if (value === 'light' || value === 'dark') root.setAttribute('data-theme', value);
+        else root.removeAttribute('data-theme');
+      };
+      // Cross-fade the whole page in one step (Safari 18+, Chrome 111+); switch instantly elsewhere.
+      if (themeFade) themeFade.skipTransition();
+      themeFade = null;
+      if (document.startViewTransition && !reduceMotion && document.visibilityState === 'visible') {
+        themeFade = document.startViewTransition(apply);
+      } else {
+        apply();
+      }
       try {
         if (value === 'auto') localStorage.removeItem('appearance');
         else localStorage.setItem('appearance', value);
@@ -31,16 +42,34 @@
   segments.forEach(syncSegmented);
 
   // ---- Expandable experience rows ----
+  const setRowOpen = (item, open) => {
+    const button = item.querySelector('button.row');
+    if (!button) return;
+    item.classList.toggle('open', open);
+    button.setAttribute('aria-expanded', String(open));
+  };
   document.querySelectorAll('.row-item').forEach((item) => {
     const button = item.querySelector('button.row');
     if (!button) return;
-    const setOpen = (open) => {
-      item.classList.toggle('open', open);
-      button.setAttribute('aria-expanded', String(open));
-    };
-    setOpen(item.hasAttribute('data-open'));
-    button.addEventListener('click', () => setOpen(!item.classList.contains('open')));
+    setRowOpen(item, item.hasAttribute('data-open'));
+    button.addEventListener('click', () => setRowOpen(item, !item.classList.contains('open')));
   });
+
+  // ---- Employer dock: open the matching role and highlight it ----
+  const revealJob = (id) => {
+    const item = document.getElementById(id);
+    if (!item || !item.classList.contains('row-item')) return;
+    setRowOpen(item, true);
+    item.classList.remove('flash');
+    void item.offsetWidth; // restart the highlight animation
+    item.classList.add('flash');
+    const button = item.querySelector('button.row');
+    if (button) button.focus({ preventScroll: true });
+  };
+  document.querySelectorAll('.dock-item[href^="#job-"]').forEach((link) => {
+    link.addEventListener('click', () => revealJob(link.getAttribute('href').slice(1)));
+  });
+  if (location.hash.startsWith('#job-')) revealJob(location.hash.slice(1));
 
   // ---- Selected work: filter by company ----
   const cards = [...document.querySelectorAll('.card[data-org]')];
